@@ -1,0 +1,13 @@
+train: C:\Users\LGY\Desktop\上传代码\OSBC-YOLO CODE\datasets\corn Taseel.v17i.yolov9\train\images
+val: C:\Users\LGY\Desktop\上传代码\OSBC-YOLO CODE\datasets\corn Taseel.v17i.yolov9\valid\images
+test: C:\Users\LGY\Desktop\上传代码\OSBC-YOLO CODE\datasets\corn Taseel.v17i.yolov9\valid\images
+
+nc: 1
+names: ['Tassel']
+
+roboflow:
+  workspace: xiaomai
+  project: corn-taseel
+  version: 17
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/xiaomai/corn-taseel/dataset/17
